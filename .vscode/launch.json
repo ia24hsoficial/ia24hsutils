@@ -14,7 +14,8 @@
                 "PORT": "8081",
                 "DATABASE_URL": "postgres://postgres:postgres@localhost:5433/management?sslmode=disable",
                 "CHATWOOT_ACCOUNTS_REFRESH_ENABLED": "true",
-                "CHATWOOT_ACCOUNTS_REFRESH_INTERVAL": "5m"
+                "CHATWOOT_ACCOUNTS_REFRESH_INTERVAL": "5m",
+                "CHATWOOT_URL": "https://plataforma.ia24hs.com.br"
             }
         }
     ]

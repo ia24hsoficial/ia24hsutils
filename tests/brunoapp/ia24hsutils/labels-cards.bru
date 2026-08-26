@@ -1,0 +1,21 @@
+meta {
+  name: Add Label to Stage Cards
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8081/api/v1/labels-cards
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "accountId": 1,
+    "funnelId": 2,
+    "stageId": 4,
+    "labelName": "moto",
+    "count": 10
+  }
+}

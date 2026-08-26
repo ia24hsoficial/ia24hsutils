@@ -1,5 +1,5 @@
-github.com/aibotforproject/supply_chatwoot v1.10.0 h1:NEorOaAIcWfuQ+/4DrUE5gHT7FoQ4XQbK2OUersUHOA=
-github.com/aibotforproject/supply_chatwoot v1.10.0/go.mod h1:eg4+aAiFJ/EtznOIFemRjY3crhe/PLz4aferzZjhVzU=
+github.com/aibotforproject/supply_chatwoot v1.11.0 h1:dRgYV17hncmkACAhECnfQlXYNvBnrBCueCHH1T2kzcw=
+github.com/aibotforproject/supply_chatwoot v1.11.0/go.mod h1:eg4+aAiFJ/EtznOIFemRjY3crhe/PLz4aferzZjhVzU=
 github.com/aibotforproject/webhook_receiver v0.16.8 h1:1yQhZXt2FQR6d8WZxtEfOXiLrdirYGyz0aDPkeylbOQ=
 github.com/aibotforproject/webhook_receiver v0.16.8/go.mod h1:7OfxMGNGA8chYlpsKTK6pf8U49LI2laGlnl4ElvyRPQ=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=

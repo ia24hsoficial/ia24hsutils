@@ -3,7 +3,7 @@ module github.com/ia24hsoficial/ia24hsutils
 go 1.25.4
 
 require (
-	github.com/aibotforproject/supply_chatwoot v1.10.0
+	github.com/aibotforproject/supply_chatwoot v1.11.0
 	github.com/go-chi/chi/v5 v5.3.2
 )
 

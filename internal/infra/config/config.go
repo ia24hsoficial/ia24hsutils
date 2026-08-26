@@ -9,6 +9,7 @@ import (
 type Config struct {
 	Port                            string
 	DatabaseURL                     string
+	ChatwootURL                     string
 	ChatwootAccountsRefreshInterval time.Duration
 	ChatwootAccountsRefreshEnabled  bool
 }
@@ -27,6 +28,7 @@ func New() (*Config, error) {
 	cfg := &Config{
 		Port:                            getEnv("PORT", "8081"),
 		DatabaseURL:                     databaseURL,
+		ChatwootURL:                     getEnv("CHATWOOT_URL", "https://plataforma.ia24hs.com.br"),
 		ChatwootAccountsRefreshInterval: chatwootAccountsRefreshInterval,
 		ChatwootAccountsRefreshEnabled:  getEnvAsBool("CHATWOOT_ACCOUNTS_REFRESH_ENABLED", true),
 	}
